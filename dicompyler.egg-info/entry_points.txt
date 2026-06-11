@@ -1,0 +1,2 @@
+[console_scripts]
+dicompyler = dicompyler.main:start
